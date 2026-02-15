@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+  background: #38bdf8;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* PROGRESS BAR */
+.progress-container {
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #38bdf8;
+  transition: width 0.4s ease;
+}
+
+.full-alert {
+  color: #f87171;
+  font-weight: bold;
+  margin-top: 10px;
+}
+/* MAP */
+.map-container {
+  height: 500px;
+  width: 100%;
+  border-radius: 20px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+/* DROPDOWN */
+.custom-select {
+  margin-top: 15px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  font-weight: 500;
+  outline: none;
+  transition: 0.3s;
+}
+
+.custom-select:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.custom-select option {
+  color: black;
+}
+
+/* BUTTON GROUP */
+.button-group {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+/* BOARD BUTTON */
+.board-btn {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+.board-btn:hover {
+  box-shadow: 0 0 15px rgba(34,197,94,0.7);
+}
+
+/* LEAVE BUTTON */
+.leave-btn {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+}
+
+.leave-btn:hover {
+  box-shadow: 0 0 15px rgba(239,68,68,0.7);
+}
+
+/* CAPACITY */
+.capacity-display {
+  margin-top: 20px;
+}
